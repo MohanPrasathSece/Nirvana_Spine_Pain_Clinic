@@ -11,7 +11,7 @@ const Blogs = () => {
   return (
     <div className="min-h-screen flex flex-col">
       <SEO
-        title="Blogs | Nirvana Spine & Pain Clinic"
+        title="Articles | Nirvana Spine & Pain Clinic"
         description="Read the latest healthcare insights, tips, and news from Nirvana Spine & Pain Clinic experts."
       />
       <Header />
@@ -21,7 +21,7 @@ const Blogs = () => {
         <section className="bg-primary/5 py-16 md:py-24">
           <div className="container-medical text-center">
             <h1 className="text-4xl md:text-5xl font-heading font-bold mb-4 text-foreground">
-              Our <span className="text-primary">Blog</span>
+              Our <span className="text-primary">Articles</span>
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
               Insights, advice, and updates from our pain management experts to help you live a healthier, pain-free life.
@@ -29,12 +29,12 @@ const Blogs = () => {
           </div>
         </section>
 
-        {/* Blogs List Section */}
+        {/* Articles List Section */}
         <section className="py-16 md:py-24">
           <div className="container-medical">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {blogsData.map((blog) => (
-                <Link to={`/blogs/${blog.id}`} key={blog.id} className="group bg-card rounded-2xl overflow-hidden border border-border shadow-sm hover:shadow-md transition-all duration-300 flex flex-col">
+                <Link to={`/articles/${blog.id}`} key={blog.id} className="group bg-card rounded-2xl overflow-hidden border border-border shadow-sm hover:shadow-md transition-all duration-300 flex flex-col">
                   {/* Image */}
                   <div className="aspect-video w-full overflow-hidden relative">
                     <img
