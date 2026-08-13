@@ -46,13 +46,13 @@
     ],
     "redirects": [
         {
-            "source": "/blogs",
-            "destination": "/articles",
+            "source": "/articles",
+            "destination": "/blogs",
             "permanent": true
         },
         {
-            "source": "/blogs/:id",
-            "destination": "/articles/:id",
+            "source": "/articles/:id",
+            "destination": "/blogs/:id",
             "permanent": true
         }
     ],

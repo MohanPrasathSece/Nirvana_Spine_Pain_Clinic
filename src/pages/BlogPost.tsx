@@ -23,8 +23,8 @@ const BlogPost = () => {
         <Header />
         <main className="flex-grow flex items-center justify-center">
           <div className="text-center">
-            <h2 className="text-2xl font-bold mb-4">Article Not Found</h2>
-            <Button onClick={() => navigate("/articles")}>Back to Articles</Button>
+            <h2 className="text-2xl font-bold mb-4">Blog Post Not Found</h2>
+            <Button onClick={() => navigate("/blogs")}>Back to Blogs</Button>
           </div>
         </main>
         <Footer />
@@ -80,9 +80,9 @@ const BlogPost = () => {
           <div className="container-medical mt-12">
             <div className="max-w-3xl mx-auto">
               <Button variant="ghost" className="mb-8 -ml-4" asChild>
-                <Link to="/articles">
+                <Link to="/blogs">
                   <ArrowLeft className="w-4 h-4 mr-2" />
-                  Back to all articles
+                  Back to all blogs
                 </Link>
               </Button>
 
@@ -120,7 +120,7 @@ const BlogPost = () => {
               <h2 className="text-3xl font-heading font-bold mb-10 text-center">Related Articles</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-center max-w-5xl mx-auto">
                 {relatedArticles.map((relatedBlog) => (
-                  <Link to={`/articles/${relatedBlog.id}`} key={relatedBlog.id} className="group bg-card rounded-2xl overflow-hidden border border-border shadow-sm hover:shadow-md transition-all duration-300 block">
+                  <Link to={`/blogs/${relatedBlog.id}`} key={relatedBlog.id} className="group bg-card rounded-2xl overflow-hidden border border-border shadow-sm hover:shadow-md transition-all duration-300 block">
                     <div className="aspect-video w-full overflow-hidden">
                       <img
                         src={relatedBlog.imageUrl}

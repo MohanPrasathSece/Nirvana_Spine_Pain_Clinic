@@ -36,8 +36,8 @@ const App = () => (
           <Route path="/privacy" element={<Privacy />} />
           <Route path="/terms" element={<Terms />} />
           <Route path="/gallery" element={<Gallery />} />
-          <Route path="/articles" element={<Blogs />} />
-          <Route path="/articles/:id" element={<BlogPost />} />
+          <Route path="/blogs" element={<Blogs />} />
+          <Route path="/blogs/:id" element={<BlogPost />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
