@@ -2,6 +2,9 @@ import sciaticaImg from "@/assets/sciatica_spine.png";
 import slipDiscImg from "@/assets/condition-slip-disc.jpg";
 import backPainImg from "@/assets/condition-back-pain.jpg";
 import officePainImg from "@/assets/office_back_pain.png";
+import spineCareImg from "@/assets/spine-care.jpg";
+import neckPainImg from "@/assets/condition-neck-pain.jpg";
+import sciaticaCondImg from "@/assets/condition-sciatica.jpg";
 
 export interface BlogPost {
   id: string;
@@ -288,6 +291,167 @@ export const blogsData: BlogPost[] = [
     imageUrl: officePainImg,
     category: "Lifestyle",
     relatedArticles: ["ignoring-back-neck-pain", "slip-disc-treatment-without-surgery"]
+  },
+  {
+    id: "mri-report-vs-body-pain",
+    title: "The MRI Report Says One Thing. Your Body Says Another.",
+    excerpt: "Many patients in Hyderabad are surprised to learn that MRI findings don't always explain the actual source of pain. An MRI report is only one part of the story—and treating a report instead of treating the patient often leads to frustration.",
+    content: `
+      <p>"Doctor, my MRI report says disc bulge. Does that mean I need surgery?"</p>
+      <p>This is one of the most common concerns among patients.</p>
+      <p>The truth is that an MRI report is only one part of the story.</p>
+      <p>Many people in Hyderabad are surprised to learn that some individuals with disc bulges or age-related changes experience little to no pain, while others with mild MRI findings may struggle with severe discomfort.</p>
+
+      <h3>Why MRI Findings Can Be Misleading</h3>
+      <p>An MRI shows structural changes in the spine, but it does not always explain the actual source of pain.</p>
+      <p>Pain can be caused by:</p>
+      <ul>
+        <li>Inflamed nerves</li>
+        <li>Joint irritation</li>
+        <li>Muscle imbalance</li>
+        <li>Chronic inflammation</li>
+      </ul>
+      <p>This is why treating a report instead of treating the patient often leads to frustration.</p>
+
+      <h3>So, What Really Matters?</h3>
+      <p>A proper diagnosis combines:</p>
+      <ul>
+        <li>Your symptoms</li>
+        <li>Clinical examination</li>
+        <li>Medical history</li>
+        <li>Imaging findings</li>
+      </ul>
+      <p>Only then can the true source of pain be identified.</p>
+
+      <h3>When Should You Seek Expert Evaluation?</h3>
+      <p>Consider consulting a pain specialist if:</p>
+      <ul>
+        <li>Your pain is affecting daily activities</li>
+        <li>Symptoms continue despite medication</li>
+        <li>You experience numbness or tingling</li>
+        <li>You are worried about MRI findings</li>
+      </ul>
+
+      <h3>FAQs</h3>
+      <h4>Does a disc bulge always require surgery?</h4>
+      <p>No. Most disc bulges can be treated without surgery.</p>
+      <h4>Can MRI findings improve over time?</h4>
+      <p>Symptoms often improve with appropriate treatment even if imaging findings remain unchanged.</p>
+      <h4>Who should review my MRI for chronic pain?</h4>
+      <p>A pain management specialist can correlate imaging findings with symptoms to identify the real cause of pain.</p>
+    `,
+    author: "Dr. Vamshi Bharadwaj",
+    date: "July 9, 2026",
+    readTime: "3 min read",
+    imageUrl: spineCareImg,
+    category: "Spine Care",
+    relatedArticles: ["best-non-surgical-treatment-sciatica", "pain-worse-without-injury"]
+  },
+  {
+    id: "pain-worse-without-injury",
+    title: "Why Did My Pain Suddenly Become Worse Even Though Nothing Happened?",
+    excerpt: "\"I didn't lift anything heavy. I didn't have an accident. I just woke up and the pain was suddenly worse.\" Many patients are surprised when severe pain appears without any obvious trigger—but pain often builds silently before demanding attention.",
+    content: `
+      <p>"I didn't lift anything heavy."</p>
+      <p>"I didn't have an accident."</p>
+      <p>"I just woke up and the pain was suddenly worse."</p>
+      <p>If this sounds familiar, you're not alone.</p>
+      <p>Many patients visiting pain clinics in Hyderabad are surprised when severe pain appears without any obvious injury or trigger. The truth is that pain often builds silently over weeks or months before finally demanding attention.</p>
+
+      <h3>Pain Rarely Starts Overnight</h3>
+      <p>What feels sudden is often the result of small stresses adding up over time:</p>
+      <ul>
+        <li>Long hours of sitting</li>
+        <li>Poor posture</li>
+        <li>Repetitive movements</li>
+        <li>Lack of physical activity</li>
+        <li>Untreated minor pain episodes</li>
+      </ul>
+      <p>Eventually, the body reaches a point where it can no longer compensate, and the pain becomes impossible to ignore.</p>
+
+      <h3>Why Does This Happen?</h3>
+      <p>Your spine, muscles, joints, and nerves work together every day. When one area becomes strained, the body adjusts to protect itself. Over time, these adjustments can create more stress elsewhere, leading to increased pain even without a specific injury.</p>
+
+      <h3>Should You Ignore It If There Was No Injury?</h3>
+      <p>No. Pain that appears suddenly without trauma should still be evaluated, especially if it:</p>
+      <ul>
+        <li>Lasts more than a few days</li>
+        <li>Travels to the arms or legs</li>
+        <li>Causes numbness or tingling</li>
+        <li>Interferes with sleep or work</li>
+      </ul>
+      <p>Early treatment often prevents small problems from becoming long-term conditions.</p>
+
+      <h3>Can It Be Treated Without Surgery?</h3>
+      <p>In many cases, yes. Modern pain management focuses on identifying the exact source of pain and treating it with targeted, non-surgical approaches whenever possible.</p>
+
+      <h3>FAQs</h3>
+      <h4>Can back pain become severe without injury?</h4>
+      <p>Yes. Repetitive strain, poor posture, and underlying conditions can cause pain to worsen gradually until symptoms suddenly become noticeable.</p>
+      <h4>Why did I wake up with severe neck or back pain?</h4>
+      <p>Muscle spasm, inflammation, or nerve irritation can become more noticeable after prolonged rest or sleep.</p>
+      <h4>When should I see a pain specialist?</h4>
+      <p>If pain persists, keeps returning, or affects daily activities, it is worth seeking professional evaluation.</p>
+    `,
+    author: "Dr. Vamshi Bharadwaj",
+    date: "July 9, 2026",
+    readTime: "3 min read",
+    imageUrl: neckPainImg,
+    category: "Pain Management",
+    relatedArticles: ["how-long-to-ignore-pain", "mri-report-vs-body-pain"]
+  },
+  {
+    id: "how-long-to-ignore-pain",
+    title: "How Long Is Too Long to Ignore Pain?",
+    excerpt: "Most people don't seek help when pain first starts. Instead, they wait. A few days become a few weeks. A few weeks become a few months. The question is: how long is too long?",
+    content: `
+      <p>Most people don't seek help when pain first starts.</p>
+      <p>Instead, they wait.</p>
+      <p>A few days become a few weeks. A few weeks become a few months.</p>
+      <p>The question is: how long is too long?</p>
+
+      <h3>If Pain Lasts a Few Days</h3>
+      <p>Minor aches after physical activity or unusual exertion often improve with rest and simple measures. But pain should gradually improve—not stay the same or become worse.</p>
+
+      <h3>If Pain Lasts More Than Two Weeks</h3>
+      <p>Pain that continues for more than two weeks deserves attention. Persistent pain may indicate:</p>
+      <ul>
+        <li>Nerve irritation</li>
+        <li>Joint inflammation</li>
+        <li>Disc-related problems</li>
+        <li>Underlying spine conditions</li>
+      </ul>
+
+      <h3>If Pain Keeps Coming Back</h3>
+      <p>Recurring pain is your body's way of telling you that the underlying issue has not been resolved. Temporary relief is not the same as treatment.</p>
+
+      <h3>When Should You Definitely Seek Help?</h3>
+      <p>Consider consulting a specialist if:</p>
+      <ul>
+        <li>Pain lasts longer than two weeks</li>
+        <li>Pain repeatedly returns</li>
+        <li>Pain spreads to your arms or legs</li>
+        <li>You experience numbness or tingling</li>
+        <li>Daily activities become difficult</li>
+      </ul>
+
+      <h3>Why Early Treatment Matters</h3>
+      <p>Addressing pain early is often simpler, faster, and less invasive than waiting until symptoms become severe. Many conditions that eventually require extensive treatment could have been managed much earlier with timely intervention.</p>
+
+      <h3>FAQs</h3>
+      <h4>How long should back pain last before seeing a doctor?</h4>
+      <p>If pain continues beyond two weeks or keeps returning, medical evaluation is recommended.</p>
+      <h4>Is chronic pain treatable without surgery?</h4>
+      <p>Many chronic pain conditions can be managed successfully using non-surgical treatments.</p>
+      <h4>Is recurring pain normal?</h4>
+      <p>No. Pain that repeatedly returns usually indicates an underlying issue that needs attention.</p>
+    `,
+    author: "Dr. Vamshi Bharadwaj",
+    date: "July 9, 2026",
+    readTime: "3 min read",
+    imageUrl: sciaticaCondImg,
+    category: "Pain Management",
+    relatedArticles: ["pain-worse-without-injury", "ignoring-back-neck-pain"]
   }
 ];
 
