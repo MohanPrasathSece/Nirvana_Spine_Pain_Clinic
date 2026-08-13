@@ -35,13 +35,25 @@
             ]
         },
         {
-            "source": "/(.*)\\.(jpg|jpeg|png|svg|ico|webp)",
+            "source": "/(.*)\\.( jpg|jpeg|png|svg|ico|webp)",
             "headers": [
                 {
                     "key": "Cache-Control",
                     "value": "public, max-age=31536000, immutable"
                 }
             ]
+        }
+    ],
+    "redirects": [
+        {
+            "source": "/blogs",
+            "destination": "/articles",
+            "permanent": true
+        },
+        {
+            "source": "/blogs/:id",
+            "destination": "/articles/:id",
+            "permanent": true
         }
     ],
     "rewrites": [
