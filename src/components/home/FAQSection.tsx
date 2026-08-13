@@ -24,7 +24,39 @@ const faqs = [
     },
     {
         question: "Where is the clinic located?",
-        answer: "Our clinic is located in Hyderabad. Please visit our contact page for the specific address and directions.",
+        answer: "Our clinic is located in Kokapet, Hyderabad — conveniently accessible from Gachibowli, Financial District, and surrounding areas. Please visit our contact page for the specific address and directions.",
+    },
+    {
+        question: "Is surgery always required for back or neck pain?",
+        answer: "No. The majority of back and neck pain conditions can be treated without surgery. We prioritize non-surgical, minimally invasive approaches such as nerve blocks, epidural injections, and targeted physiotherapy before considering surgical options.",
+    },
+    {
+        question: "How long does a consultation appointment take?",
+        answer: "A typical first consultation takes approximately 30 to 45 minutes. This includes a review of your symptoms, clinical examination, discussion of your medical history, and a personalized treatment plan.",
+    },
+    {
+        question: "How many sessions are needed before I see improvement?",
+        answer: "This varies depending on the condition and treatment chosen. Many patients experience significant relief after 2 to 4 sessions. Your doctor will guide you on expected timelines based on your specific diagnosis.",
+    },
+    {
+        question: "Can I get treatment if my MRI shows a disc bulge?",
+        answer: "Yes. A disc bulge does not automatically mean you need surgery. In most cases, targeted non-surgical treatments effectively relieve pain and allow the disc to heal over time. Our specialist will evaluate your MRI along with your symptoms to create the right plan.",
+    },
+    {
+        question: "Is pain management only for elderly patients?",
+        answer: "No. Pain management is for anyone experiencing persistent or chronic pain, regardless of age. We regularly treat working professionals, young adults, and elderly patients alike.",
+    },
+    {
+        question: "What should I do if my pain suddenly gets worse?",
+        answer: "Do not ignore sudden worsening of pain, especially if accompanied by numbness, tingling, or weakness in the arms or legs. Contact our clinic immediately or seek emergency care if symptoms are severe.",
+    },
+    {
+        question: "How do I book an appointment?",
+        answer: "You can book an appointment by calling us at +91 93928 34992, or by filling out the appointment form on our Contact page. We will confirm your slot at the earliest.",
+    },
+    {
+        question: "Do you offer online or teleconsultation?",
+        answer: "Yes, teleconsultation is available for follow-up appointments and initial queries. Please contact us to check availability and schedule a virtual consultation.",
     },
 ];
 
