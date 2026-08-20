@@ -5,6 +5,11 @@ import officePainImg from "@/assets/office_back_pain.png";
 import spineCareImg from "@/assets/spine-care.jpg";
 import neckPainImg from "@/assets/condition-neck-pain.jpg";
 import sciaticaCondImg from "@/assets/condition-sciatica.jpg";
+import physioImg from "@/assets/treatment-physiotherapy.jpg";
+import nightPainImg from "@/assets/back-pain.jpg";
+import referredPainImg from "@/assets/neck-pain.jpg";
+import injectionImg from "@/assets/treatment-injection.jpg";
+import diagnosticImg from "@/assets/diagnostic.jpg";
 
 export interface BlogPost {
   id: string;
@@ -452,6 +457,238 @@ export const blogsData: BlogPost[] = [
     imageUrl: sciaticaCondImg,
     category: "Pain Management",
     relatedArticles: ["pain-worse-without-injury", "ignoring-back-neck-pain"]
+  },
+  {
+    id: "exercising-why-does-everything-hurt",
+    title: "You Started Exercising Again — So Why Does Everything Hurt?",
+    excerpt: "Monday: \"I'm finally getting back into shape.\" Wednesday: \"Why does everything hurt?\" If you've recently returned to the gym or increased workout intensity, here is how to know when exercise pain requires specialist evaluation.",
+    content: `
+      <p>Monday: "I'm finally getting back into shape."</p>
+      <p>Wednesday: "Why does everything hurt?"</p>
+      <p>If you've recently returned to the gym, started running, joined a sport or suddenly increased your workout intensity, you're probably familiar with this situation.</p>
+      <p>Some soreness can be a normal response to unfamiliar exercise. Delayed muscle soreness commonly develops several hours after a new or intense workout and usually settles within a few days.</p>
+      <p>But not every type of exercise-related pain should be pushed through.</p>
+
+      <h3>When Is It More Than Normal Soreness?</h3>
+      <p>Pay attention if your pain:</p>
+      <ul>
+        <li>Is sharp rather than a general muscle ache</li>
+        <li>Keeps getting worse</li>
+        <li>Causes swelling or significant weakness</li>
+        <li>Limits normal movement</li>
+        <li>Continues well beyond the expected recovery period</li>
+      </ul>
+      <p>Sports and exercise injuries can develop suddenly or gradually through repetitive use and overuse.</p>
+
+      <h3>The "No Pain, No Gain" Problem</h3>
+      <p>Pushing harder isn't always better.</p>
+      <p>If your body is repeatedly telling you something is wrong, continuing the same activity without understanding the cause can delay recovery or aggravate an existing problem.</p>
+      <p>The answer isn't necessarily to stop exercising forever. It is to understand what is causing the pain and how to return to activity safely.</p>
+
+      <h3>When Should You Get Evaluated?</h3>
+      <p>If exercise-related pain keeps returning or starts affecting your everyday movement, a specialist assessment can help determine whether you're dealing with muscle, joint, nerve or other musculoskeletal pain.</p>
+      <p>At Nirvana Spine & Pain Clinic in Kokapet, Hyderabad, the focus is on identifying the source of pain and developing an appropriate treatment plan rather than simply asking you to live with it.</p>
+
+      <h3>FAQs</h3>
+      <h4>Is pain after starting a new workout normal?</h4>
+      <p>Some muscle soreness can occur after unfamiliar or intense exercise and often settles within a few days.</p>
+      <h4>When is workout pain a concern?</h4>
+      <p>Persistent, worsening, sharp or function-limiting pain should be evaluated.</p>
+      <h4>Should I stop exercising if I have pain?</h4>
+      <p>The appropriate level of activity depends on the cause and severity of the pain. A healthcare professional can guide you on safe activity and recovery.</p>
+    `,
+    author: "Dr. Vamshi Bharadwaj",
+    date: "August 13, 2026",
+    readTime: "3 min read",
+    imageUrl: physioImg,
+    category: "Sports & Fitness",
+    relatedArticles: ["how-long-to-ignore-pain", "pain-worse-without-injury"]
+  },
+  {
+    id: "why-does-pain-get-worse-at-night",
+    title: "Why Does Your Pain Get Worse at Night?",
+    excerpt: "You get into bed expecting to rest, but the pain won't let you sleep. When poor sleep and persistent pain feed into each other, finding the true underlying cause is essential for recovery.",
+    content: `
+      <p>You finally finish your day.</p>
+      <p>You get into bed expecting to rest.</p>
+      <p>But instead, you keep changing positions because the pain won't let you sleep.</p>
+      <p>For some people, nighttime is when their pain becomes most noticeable. And when poor sleep and persistent pain start feeding into each other, the problem can become exhausting. Chronic pain and sleep problems can reinforce each other, making pain harder to manage.</p>
+
+      <h3>Why Can Pain Feel Worse at Night?</h3>
+      <p>Several factors may contribute:</p>
+      <ul>
+        <li>During the day, you are moving, working and distracted by different activities. At night, there are fewer distractions, so pain may become much more noticeable.</li>
+        <li>Your sleeping position can also affect symptoms, particularly if a particular position places pressure on an already sensitive area.</li>
+      </ul>
+      <p>But persistent nighttime pain shouldn't always be dismissed as "just sleeping badly."</p>
+
+      <h3>When Should You Pay Attention?</h3>
+      <p>You should consider professional evaluation if your pain:</p>
+      <ul>
+        <li>Frequently wakes you from sleep</li>
+        <li>Is progressively getting worse</li>
+        <li>Continues despite changing sleeping positions</li>
+        <li>Is accompanied by numbness or weakness</li>
+        <li>Is affecting your daily energy and activities</li>
+      </ul>
+      <p>Some forms of nighttime or worsening pain can require medical assessment, particularly when accompanied by other warning signs.</p>
+
+      <h3>Better Sleep Starts With Understanding the Pain</h3>
+      <p>Changing your pillow or sleeping position may help some people.</p>
+      <p>But if the pain keeps returning night after night, the more important question is: <em>What is causing it?</em></p>
+      <p>At Nirvana Spine & Pain Clinic in Kokapet, Hyderabad, the focus is on evaluating the source of spine, nerve, joint and chronic pain and selecting treatment according to the patient's condition.</p>
+      <p>Because you shouldn't have to choose between getting through the day and getting a good night's sleep.</p>
+
+      <h3>FAQs</h3>
+      <h4>Why does my pain feel worse at night?</h4>
+      <p>Pain can become more noticeable when there are fewer daytime distractions, and sleep position may influence symptoms.</p>
+      <h4>Should I worry if pain keeps waking me up?</h4>
+      <p>Persistent pain that repeatedly disrupts sleep should be medically evaluated, especially if it is worsening or accompanied by other symptoms.</p>
+      <h4>Can treating chronic pain improve sleep?</h4>
+      <p>Managing the underlying pain may help improve sleep, although the appropriate treatment depends on the cause.</p>
+    `,
+    author: "Dr. Vamshi Bharadwaj",
+    date: "August 13, 2026",
+    readTime: "3 min read",
+    imageUrl: nightPainImg,
+    category: "Pain Management",
+    relatedArticles: ["how-long-to-ignore-pain", "pain-worse-without-injury"]
+  },
+  {
+    id: "pain-may-not-be-where-it-hurts",
+    title: "The Pain You Feel May Not Be Coming From Where It Hurts",
+    excerpt: "You feel pain in your shoulder, but what if the actual source is in your neck? Learn how referred pain works and why identifying the real source is critical for effective treatment.",
+    content: `
+      <p>You feel pain in your shoulder.</p>
+      <p>So naturally, you assume something is wrong with your shoulder.</p>
+      <p>But what if the actual source of the pain is somewhere else?</p>
+      <p>This is known as <strong>referred pain</strong>—when pain is felt in an area different from the structure causing it.</p>
+
+      <h3>Why Does This Happen?</h3>
+      <p>Different tissues and organs can share nerve pathways. Because of this, the brain may sometimes interpret signals from deeper or distant structures as pain in another area.</p>
+      <p>That is why simply pointing to where it hurts does not always tell a doctor where the problem actually is.</p>
+      <p>For example, certain problems involving the neck can sometimes cause pain around the shoulder or arm rather than only in the neck.</p>
+
+      <h3>Why Is This Important?</h3>
+      <p>If you only treat the painful area, you may keep getting temporary relief without addressing the actual source.</p>
+      <p>This is one reason pain specialists look at the pattern, location, movement, associated symptoms and clinical findings before deciding on treatment.</p>
+      <p>Sometimes, targeted diagnostic procedures can also help determine whether a particular structure is contributing to the pain.</p>
+
+      <h3>When Should You Get It Evaluated?</h3>
+      <p>If your pain:</p>
+      <ul>
+        <li>Keeps returning despite treatment</li>
+        <li>Appears in an unusual pattern</li>
+        <li>Travels from one area to another</li>
+        <li>Does not improve as expected</li>
+      </ul>
+      <p>…it may be worth asking a more important question: <em>"Where is my pain coming from?"</em> rather than simply <em>"Where does it hurt?"</em></p>
+      <p>At Nirvana Spine & Pain Clinic, Kokapet, Hyderabad, understanding the source of pain is an important part of creating an individualized treatment plan.</p>
+
+      <h3>FAQs</h3>
+      <h4>Can pain occur somewhere other than its actual source?</h4>
+      <p>Yes. This is called referred pain.</p>
+      <h4>Why does my shoulder hurt when the problem may be in my neck?</h4>
+      <p>Certain nerves and pain pathways can cause pain to be felt away from the original source.</p>
+      <h4>How can a pain specialist identify the source?</h4>
+      <p>The diagnosis may involve symptom patterns, physical examination, imaging when appropriate and, in selected cases, diagnostic procedures.</p>
+    `,
+    author: "Dr. Vamshi Bharadwaj",
+    date: "August 13, 2026",
+    readTime: "3 min read",
+    imageUrl: referredPainImg,
+    category: "Spine Care",
+    relatedArticles: ["mri-report-vs-body-pain", "can-short-procedure-identify-source-of-pain"]
+  },
+  {
+    id: "injection-worked-why-pain-came-back",
+    title: "The Injection Worked. So Why Did My Pain Come Back?",
+    excerpt: "You finally found relief with an injection, but weeks or months later the pain returned. Does that mean the treatment failed? Here is why pain can recur and what a proper reassessment involves.",
+    content: `
+      <p>You finally found something that worked.</p>
+      <p>Your pain reduced.</p>
+      <p>You started walking better. Sleeping better. Living normally again.</p>
+      <p>Then, weeks or months later, the pain returned.</p>
+      <p>Does that mean the treatment failed? Not necessarily.</p>
+
+      <h3>Pain Relief Doesn't Always Mean the Problem Has Disappeared</h3>
+      <p>Some interventional pain procedures are designed to reduce inflammation or interrupt pain signals.</p>
+      <p>They can provide meaningful relief, but the underlying condition may still exist.</p>
+      <p>For example, nerves can gradually recover their ability to transmit pain signals after certain treatments. That is one reason pain can sometimes return after a period of improvement.</p>
+
+      <h3>Does Returning Pain Mean You Need the Same Procedure Again?</h3>
+      <p>Not automatically.</p>
+      <p>A pain specialist should reassess the situation. Your current symptoms may be different from your original symptoms. The source of pain may have changed, or another structure may now be contributing. This is why repeating a procedure should not be automatic.</p>
+
+      <h3>What Happens During Reassessment?</h3>
+      <p>Your specialist may review:</p>
+      <ul>
+        <li>How much relief you previously experienced</li>
+        <li>How long the relief lasted</li>
+        <li>Whether your symptoms have changed</li>
+        <li>Your current examination findings</li>
+        <li>Whether further intervention is appropriate</li>
+      </ul>
+      <p>The objective is not simply to repeat treatment. It is to understand why the pain returned and what makes sense next.</p>
+      <p>At Nirvana Spine & Pain Clinic, Kokapet, Hyderabad, treatment decisions are based on the individual's condition rather than following a fixed procedure schedule.</p>
+
+      <h3>FAQs</h3>
+      <h4>Can pain return after an injection?</h4>
+      <p>Yes. The duration of relief varies depending on the condition, procedure and individual patient.</p>
+      <h4>Does recurring pain mean the procedure failed?</h4>
+      <p>Not necessarily. Temporary or longer-term relief can occur even when the underlying condition remains.</p>
+      <h4>Should I repeat the same injection if my pain returns?</h4>
+      <p>A specialist should reassess your symptoms before deciding whether repeating the procedure is appropriate.</p>
+    `,
+    author: "Dr. Vamshi Bharadwaj",
+    date: "August 17, 2026",
+    readTime: "3 min read",
+    imageUrl: injectionImg,
+    category: "Pain Management",
+    relatedArticles: ["can-short-procedure-identify-source-of-pain", "slip-disc-treatment-without-surgery"]
+  },
+  {
+    id: "can-short-procedure-identify-source-of-pain",
+    title: "Can a Short Procedure Help Identify the Source of Your Pain?",
+    excerpt: "When scans show multiple changes and treatments only provide temporary relief, a diagnostic block can help pinpoint the exact nerve or structure generating your pain.",
+    content: `
+      <p>Imagine having pain in your back for months.</p>
+      <p>Your scans show several changes.</p>
+      <p>Different treatments have helped only temporarily.</p>
+      <p>The biggest question remains: <em>"Which structure is actually causing my pain?"</em></p>
+      <p>In selected cases, an interventional pain specialist may use a diagnostic block to help answer that question.</p>
+
+      <h3>What Is a Diagnostic Block?</h3>
+      <p>A diagnostic block involves placing medication near a specific nerve or structure suspected of contributing to pain.</p>
+      <p>The response is then carefully assessed. If the patient's familiar pain improves significantly, that information can help support the suspected pain source.</p>
+
+      <h3>Why Is This Different From a Regular Injection?</h3>
+      <p>The purpose isn't simply to provide temporary relief. It can also provide diagnostic information.</p>
+      <p>This matters because several structures in the same region can potentially generate pain. Instead of assuming the cause, a specialist can use the patient's symptoms, examination, imaging and—when appropriate—the response to a targeted block to build a clearer picture.</p>
+
+      <h3>Does Every Patient Need One?</h3>
+      <p>No. Diagnostic blocks are considered only when they are clinically appropriate. They are part of a broader diagnostic process—not a shortcut to treatment.</p>
+
+      <h3>What Can Happen Next?</h3>
+      <p>Depending on the findings, your specialist may recommend continued conservative care, rehabilitation, medication management or an appropriate interventional procedure.</p>
+      <p>The important part is having a better understanding of the pain source before deciding what comes next.</p>
+      <p>At Nirvana Spine & Pain Clinic in Kokapet, Hyderabad, interventional pain management combines clinical evaluation with targeted procedures when appropriate.</p>
+
+      <h3>FAQs</h3>
+      <h4>What is a diagnostic nerve block?</h4>
+      <p>It is a targeted procedure used to help determine whether a particular nerve or structure is contributing to pain.</p>
+      <h4>Does a diagnostic block mean I need surgery?</h4>
+      <p>No. It is a diagnostic tool and does not automatically indicate surgery.</p>
+      <h4>Why are diagnostic blocks useful?</h4>
+      <p>They can provide additional information when the suspected source of pain is not clear from symptoms and imaging alone.</p>
+    `,
+    author: "Dr. Vamshi Bharadwaj",
+    date: "August 17, 2026",
+    readTime: "3 min read",
+    imageUrl: diagnosticImg,
+    category: "Interventional Procedures",
+    relatedArticles: ["injection-worked-why-pain-came-back", "pain-may-not-be-where-it-hurts"]
   }
 ];
+
 
