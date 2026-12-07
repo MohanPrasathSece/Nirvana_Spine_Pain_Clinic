@@ -28,7 +28,7 @@ const Footer = () => {
           <div>
             <Link to="/" className="flex items-center mb-4">
               <img
-                src="/logo.png"
+                src="/logo-nobg.png"
                 alt="Nirvana Spine & Pain Clinic Logo"
                 className="h-16 w-auto"
               />

@@ -20,7 +20,7 @@ const NotFound = () => {
       <div className="text-center">
         <a href="/" className="inline-block mb-6">
           <img
-            src="/logo.png"
+            src="/logo-nobg.png"
             alt="Nirvana Spine & Pain Clinic Logo"
             className="h-20 w-auto mx-auto"
           />
