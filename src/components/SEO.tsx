@@ -20,7 +20,7 @@ const SEO = ({
     breadcrumbs,
     canonical,
     type = "MedicalWebPage",
-    primaryImage = "https://nirvanapainclinic.com/new logo.png",
+    primaryImage = "https://nirvanapainclinic.com/logo.png",
     noindex = false
 }: SEOProps) => {
     useEffect(() => {
@@ -90,12 +90,12 @@ const SEO = ({
             "logo": {
                 "@type": "ImageObject",
                 "@id": `${baseUrl}/#logo`,
-                "url": `${baseUrl}/new logo.png`,
-                "contentUrl": `${baseUrl}/new logo.png`,
+                "url": `${baseUrl}/logo.png`,
+                "contentUrl": `${baseUrl}/logo.png`,
                 "caption": "Nirvana Spine & Pain Clinic",
                 "inLanguage": "en-IN",
-                "width": 512,
-                "height": 512
+                "width": 836,
+                "height": 1007
             },
             "image": { "@id": `${baseUrl}/#logo` },
             "telephone": "+919392834992",

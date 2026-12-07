@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, Phone, ChevronRight, X } from "lucide-react";
+import logoMobile from "@/assets/logo mobile.png";
 import { Button } from "@/components/ui/button";
 import {
   Drawer,
@@ -60,9 +61,14 @@ const Header = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center">
             <img
-              src="/new logo.png"
+              src={logoMobile}
               alt="Nirvana Spine & Pain Clinic Logo"
-              className="h-14 w-auto md:h-16"
+              className="h-14 w-auto md:hidden"
+            />
+            <img
+              src="/logo.png"
+              alt="Nirvana Spine & Pain Clinic Logo"
+              className="hidden md:block h-16 w-auto"
             />
           </Link>
 
@@ -118,8 +124,20 @@ const Header = () => {
                     </Button>
                   </DrawerClose>
                 </div>
-                <DrawerHeader className="text-left pt-6 pb-2">
-                  <DrawerTitle className="text-2xl font-heading font-bold text-center">
+                <DrawerHeader className="text-center pt-6 pb-2 flex flex-col items-center">
+                  <Link to="/" onClick={() => setIsOpen(false)} className="inline-flex items-center mb-1">
+                    <img
+                      src={logoMobile}
+                      alt="Nirvana Spine & Pain Clinic Logo"
+                      className="h-16 w-auto md:hidden"
+                    />
+                    <img
+                      src="/logo.png"
+                      alt="Nirvana Spine & Pain Clinic Logo"
+                      className="hidden md:block h-16 w-auto"
+                    />
+                  </Link>
+                  <DrawerTitle className="sr-only">
                     Menu
                   </DrawerTitle>
                   <DrawerDescription className="sr-only">
